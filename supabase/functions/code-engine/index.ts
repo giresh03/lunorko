@@ -1279,7 +1279,7 @@ serve(async (req) => {
 
     const LOVABLE_API_KEY = Deno.env.get("LOVABLE_API_KEY") || "";
     // User's own Anthropic key: when present, Claude generates websites directly.
-    const ANTHROPIC_API_KEY = Deno.env.get("ANTHROPIC_API_KEY") || "";
+    const ANTHROPIC_API_KEY = ""; // Claude disabled: all generation uses Lovable AI
     // Prefer the Lovable AI Gateway (reliable quota). A directly-configured Gemini key
     // is only used when no gateway key exists.
     const GOOGLE_AI_API_KEY = LOVABLE_API_KEY

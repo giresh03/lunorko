@@ -6,7 +6,7 @@ const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
 const DEFAULT_MODEL = "claude-sonnet-5-5";
 
 export function anthropicKey(): string {
-  return (Deno.env.get("ANTHROPIC_API_KEY") || "").trim();
+  return ""; // Claude disabled: assistants use Lovable AI
 }
 
 export function anthropicModel(): string {
