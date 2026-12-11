@@ -36,7 +36,6 @@ import Internships from "./pages/Internships";
 import GermanyProgramDetails from "./pages/GermanyProgramDetails";
 import DownloadPage from "./pages/Download";
 import NotFound from "./pages/NotFound";
-import PopAd from "./components/PopAd";
 import OnboardingDialog from "./components/onboarding/OnboardingDialog";
 import AssistantLauncher from "./components/assistant/AssistantLauncher";
 import LunorLoader from "./components/LunorLoader";
@@ -72,7 +71,6 @@ const AppContent = () => {
 
   return (
     <BrowserRouter>
-      <PopAd />
       <AuthEntryModal />
       <OnboardingDialog />
       <AssistantLauncher />

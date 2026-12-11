@@ -117,8 +117,8 @@ const plans = [
   {
     id: "professional",
     name: "Professional",
-    price: 32000,
-    amountPaise: 3200000,
+    price: 500,
+    amountPaise: 50000,
     icon: Rocket,
     credits: 10000,
     color: "from-primary/20 to-primary/5",
@@ -314,9 +314,9 @@ const Pricing = () => {
                     <span className="text-4xl font-bold text-foreground">Free</span>
                   ) : (
                     <>
-                      {appliedCoupon && <span className="block text-sm text-muted-foreground line-through mb-1">₹{p.price.toLocaleString("en-IN")}/{p.id === "professional" ? "year" : "month"}</span>}
+                      {appliedCoupon && <span className="block text-sm text-muted-foreground line-through mb-1">₹{p.price.toLocaleString("en-IN")}/month</span>}
                       <span className="text-4xl font-bold text-foreground">₹{Number(displayPrice).toLocaleString("en-IN")}</span>
-                      <span className="text-sm text-muted-foreground">/{p.id === "professional" ? "year" : "month"}</span>
+                      <span className="text-sm text-muted-foreground">/month</span>
                     </>
                   )}
                 </div>

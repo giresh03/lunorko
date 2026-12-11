@@ -1,5 +1,5 @@
 export const FESTIVAL_COUPON = "DUSHERA2026";
-export const REGULAR_PRICES = { pro: 15000, premium: 25000, professional: 3200000, topup: 5000 } as const;
+export const REGULAR_PRICES = { pro: 15000, premium: 25000, professional: 50000, topup: 5000 } as const;
 export const FESTIVAL_PRICES = { pro: 5900, premium: 9900, professional: 16900 } as const;
 export type PurchasePlan = keyof typeof REGULAR_PRICES;
 export const GERMANY_PROGRAM_ID = "germany-parul";
