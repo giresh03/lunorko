@@ -12,3 +12,10 @@
 - [x] Show the supplied 20 November 2026 payment deadline; deadline and 20 existing pricing/payment tests pass.
 - [x] Verify all page navigation, mobile layout, signed-out purchase entry and signed-in live Razorpay checkout opening; no payment submitted.
 - [ ] Publish official syllabus, curriculum, teaching dates, fee inclusions, refund terms and verified testimonials — awaiting documents from the program team.
+# Coding practice workspace (DSA & Competitive)
+- [x] Problem bank: 81 problems, beginner to advanced, company tags, C/C++/Python/Java starters; expected answers computed from reference solutions.
+- [x] Problem list page and split problem/editor workspace with sample, custom and hidden tests.
+- [x] AI hints and error explanations (1 AI credit per reply); hint verified in the browser.
+- [x] Save solved progress per student (recorded only by the checking service).
+- [x] Replace the DSA & Competitive workspace tab with the problem list.
+- [ ] Switch on Run and Submit — awaiting a Judge0 key (JUDGE0_API_KEY) from the owner; running real C/C++/Python/Java code is untested until then.

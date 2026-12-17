@@ -1,10 +1,11 @@
 import { useParams, Link, useNavigate } from "react-router-dom";
 import EditorPaywall from "@/components/EditorPaywall";
+import ProblemList from "@/components/practice/ProblemList";
 import DesignEditorMain from "@/components/design-editor/DesignEditorMain";
 import { useRef, useState, useEffect, useMemo } from "react";
 import {
   ArrowLeft, BookOpen, Video, FileText, ExternalLink,
-  CheckCircle2, Maximize2, Play, Clock, GraduationCap, Star, BookMarked,
+  CheckCircle2, Maximize2, ListChecks, Play, Clock, GraduationCap, Star, BookMarked,
   TrendingUp, Zap, Bookmark, CalendarDays, Download, Eye
 } from "lucide-react";
 import VideoLearningHub from "@/components/VideoLearningHub";
@@ -240,6 +241,7 @@ const DomainDetail = () => {
     fetchAdminResources();
   }, [domainId]);
   const isUIUXDomain = domainId === 'ui-ux';
+  const isPracticeDomain = domainId === 'dsa';
   const { toast } = useToast();
   const { user } = useAuth();
   const { hasEditorAccessForDomain } = useSubscription();
@@ -499,7 +501,11 @@ const DomainDetail = () => {
               value="editor"
               className="rounded-none border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:shadow-none px-6 py-3"
             >
-              <Maximize2 className="mr-2 h-4 w-4" /> Code Editor
+              {isPracticeDomain ? (
+                <><ListChecks className="mr-2 h-4 w-4" /> Practice Problems</>
+              ) : (
+                <><Maximize2 className="mr-2 h-4 w-4" /> Code Editor</>
+              )}
             </TabsTrigger>
             <TabsTrigger
               value="videos"
@@ -635,7 +641,9 @@ const DomainDetail = () => {
 
           {/* Code Editor Tab */}
           <TabsContent value="editor">
-            {hasEditorAccess ? (
+            {isPracticeDomain ? (
+              <ProblemList />
+            ) : hasEditorAccess ? (
               <div className="rounded-xl border border-border bg-card p-12 text-center">
                 <div className="flex flex-col items-center gap-4">
                   <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/10">

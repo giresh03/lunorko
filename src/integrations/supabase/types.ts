@@ -1675,6 +1675,43 @@ export type Database = {
         }
         Relationships: []
       }
+      practice_submissions: {
+        Row: {
+          code: string
+          created_at: string
+          id: string
+          language: string
+          passed_tests: number
+          problem_id: string
+          status: string
+          total_tests: number
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          code?: string
+          created_at?: string
+          id?: string
+          language: string
+          passed_tests?: number
+          problem_id: string
+          status: string
+          total_tests?: number
+          user_id: string
+        }
+        Update: {
+          code?: string
+          created_at?: string
+          id?: string
+          language?: string
+          passed_tests?: number
+          problem_id?: string
+          status?: string
+          total_tests?: number
+          user_id?: string
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           age: number | null

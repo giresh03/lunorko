@@ -20,6 +20,8 @@ import ResetPassword from "./pages/ResetPassword";
 import Pricing from "./pages/Pricing";
 import AdminPanel from "./pages/AdminPanel";
 import DailyChallenge from "./pages/DailyChallenge";
+import PracticeProblems from "./pages/PracticeProblems";
+import PracticeWorkspace from "./pages/PracticeWorkspace";
 import Achievements from "./pages/Achievements";
 import SkillRadar from "./pages/SkillRadar";
 import ResumeBuilder from "./pages/ResumeBuilder";
@@ -90,6 +92,8 @@ const AppContent = () => {
         <Route path="/pricing" element={<Pricing />} />
         <Route path="/admin" element={<AdminPanel />} />
         <Route path="/challenge/:domainId" element={<DailyChallenge />} />
+        <Route path="/practice" element={<PracticeProblems />} />
+        <Route path="/practice/:problemId" element={<PracticeWorkspace />} />
         <Route path="/achievements" element={<Achievements />} />
         <Route path="/skill-radar" element={<SkillRadar />} />
         <Route path="/resume-builder" element={<ResumeBuilder />} />
