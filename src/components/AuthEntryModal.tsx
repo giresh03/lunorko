@@ -7,7 +7,8 @@ import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/useAuth";
 import { signInWithGoogle } from "@/lib/auth";
 import { cn } from "@/lib/utils";
-import logo from "@/assets/logo.jpeg";
+import logoAsset from "@/assets/logo-lst.png.asset.json";
+const logo = logoAsset.url;
 
 const SKIP_PATHS = new Set(["/auth", "/reset-password"]);
 
@@ -65,7 +66,7 @@ export default function AuthEntryModal() {
 
           <div className="bg-gradient-to-br from-primary/15 via-background to-background px-6 pt-10 pb-6 text-center border-b border-border">
             <div className="flex justify-center mb-4">
-              <img src={logo} alt="" className="h-14 w-14 rounded-xl object-cover ring-2 ring-primary/30 shadow-lg" />
+              <img src={logo} alt="" className="h-14 w-14 object-contain" />
             </div>
             <DialogHeader className="space-y-2">
               <DialogTitle className="text-2xl font-bold tracking-tight">Welcome to Lunor.AI</DialogTitle>

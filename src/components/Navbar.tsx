@@ -14,7 +14,8 @@ import {
 import { useAuth } from "@/hooks/useAuth";
 import { useAdmin } from "@/hooks/useAdmin";
 import { useProfile } from "@/hooks/useProfile";
-import logo from "@/assets/logo.jpeg";
+import logoAsset from "@/assets/logo-lst.png.asset.json";
+const logo = logoAsset.url;
 import { signInWithGoogle } from "@/lib/auth";
 
 const GoogleIcon = () => (
@@ -114,22 +115,13 @@ const Navbar = () => {
             onMouseEnter={() => setLogoHovered(true)}
             onMouseLeave={() => setLogoHovered(false)}
           >
-            <div className="relative">
-              <img
-                src={logo}
-                alt="Lunor.AI logo"
-                className={`h-9 w-9 rounded-lg object-cover ring-2 transition-all duration-500 ${
-                  logoHovered
-                    ? "ring-primary shadow-lg shadow-primary/30 scale-110 rotate-3"
-                    : "ring-border/30 scale-100 rotate-0"
-                }`}
-              />
-              <div
-                className={`absolute -inset-1 rounded-xl bg-primary/20 blur-md transition-opacity duration-500 ${
-                  logoHovered ? "opacity-100" : "opacity-0"
-                }`}
-              />
-            </div>
+            <img
+              src={logo}
+              alt="Lunor.AI logo"
+              className={`h-9 w-9 object-contain transition-transform duration-300 ${
+                logoHovered ? "-translate-y-0.5" : ""
+              }`}
+            />
             <span
               className={`text-lg font-bold tracking-tight transition-colors duration-300 ${
                 logoHovered ? "text-primary" : "text-foreground"

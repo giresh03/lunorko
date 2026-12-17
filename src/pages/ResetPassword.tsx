@@ -7,7 +7,8 @@ import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import logo from "@/assets/logo.jpeg";
+import logoAsset from "@/assets/logo-lst.png.asset.json";
+const logo = logoAsset.url;
 
 const ResetPassword = () => {
   const [password, setPassword] = useState("");
@@ -65,7 +66,7 @@ const ResetPassword = () => {
         <Navbar />
         <main className="container mx-auto flex min-h-[calc(100vh-4rem)] items-center justify-center px-4 pt-16">
           <div className="w-full max-w-md rounded-lg border border-border bg-card p-8 text-center">
-            <img src={logo} alt="Lunor.AI" className="mx-auto mb-4 h-12 w-12 rounded-md" />
+            <img src={logo} alt="Lunor.AI" className="mx-auto mb-4 h-12 w-12 object-contain" />
             <h1 className="mb-2 text-2xl font-bold text-foreground">Invalid Reset Link</h1>
             <p className="mb-6 text-sm text-muted-foreground">
               This link is invalid or has expired. Please request a new password reset.
@@ -86,7 +87,7 @@ const ResetPassword = () => {
       <main className="container mx-auto flex min-h-[calc(100vh-4rem)] items-center justify-center px-4 pt-16">
         <div className="w-full max-w-md rounded-lg border border-border bg-card p-8">
           <div className="mb-6 flex flex-col items-center gap-3">
-            <img src={logo} alt="Lunor.AI" className="h-12 w-12 rounded-md" />
+            <img src={logo} alt="Lunor.AI" className="h-12 w-12 object-contain" />
             <h1 className="text-2xl font-bold text-foreground">Set New Password</h1>
             <p className="text-sm text-muted-foreground">Enter your new password below</p>
           </div>

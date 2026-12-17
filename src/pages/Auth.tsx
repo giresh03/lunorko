@@ -13,7 +13,8 @@ import { useAuth } from "@/hooks/useAuth";
 import { getSiteUrl, signInWithGoogle } from "@/lib/auth";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import logo from "@/assets/logo.jpeg";
+import logoAsset from "@/assets/logo-lst.png.asset.json";
+const logo = logoAsset.url;
 import { Loader2, AlertCircle, CheckCircle2, Eye, EyeOff } from "lucide-react";
 
 const signUpSchema = z.object({
@@ -205,7 +206,7 @@ const Auth = () => {
       <main className="container mx-auto flex min-h-[calc(100vh-4rem)] items-center justify-center px-4 pt-16">
         <div className="w-full max-w-md rounded-lg border border-border bg-card p-8">
           <div className="mb-6 flex flex-col items-center gap-3">
-            <img src={logo} alt="Lunor.AI" className="h-12 w-12 rounded-md" />
+            <img src={logo} alt="Lunor.AI" className="h-12 w-12 object-contain" />
             <h1 className="text-2xl font-bold text-foreground">
               {isForgotPassword ? "Reset Password" : isSignUp ? "Create Account" : "Welcome Back"}
             </h1>
