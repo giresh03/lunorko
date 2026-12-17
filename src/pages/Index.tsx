@@ -1,11 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Sparkles, BookOpen, Code2, Zap, Users, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { TypewriterEffectSmooth } from "@/components/ui/typewriter-effect";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { useScrollReveal, scrollRevealStyle } from "@/hooks/useScrollReveal";
-import { ParallaxLayer } from "@/hooks/useParallax";
 import WhyLunorSection from "@/components/home/WhyLunorSection";
 import Domains3DSection from "@/components/home/Domains3DSection";
 import StatsSection from "@/components/home/StatsSection";
@@ -29,19 +27,9 @@ const Index = () => {
       <HeroSection />
 
       {/* Features */}
-      <ParallaxLayer speed={0.04}>
         <section className="container mx-auto px-4 py-20">
           <div className="mb-12 text-center scroll-reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">
-            <TypewriterEffectSmooth
-              words={[
-                { text: "Everything" },
-                { text: "You" },
-                { text: "Need" },
-                { text: "to" },
-                { text: "Excel", className: "text-primary dark:text-primary" },
-              ]}
-              className="font-serif justify-center text-foreground"
-            />
+            <h2 className="font-serif text-3xl font-bold text-foreground md:text-4xl">Everything You Need to <span className="text-primary">Excel</span></h2>
             <p className="mt-2 text-muted-foreground">Built for engineering students who want to go beyond the classroom</p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -71,73 +59,43 @@ const Index = () => {
             ))}
           </div>
         </section>
-      </ParallaxLayer>
 
       {/* 3D Domains Showcase */}
-      <ParallaxLayer speed={0.06}>
         <Domains3DSection />
-      </ParallaxLayer>
 
       {/* Why Lunor */}
-      <ParallaxLayer speed={0.05}>
         <WhyLunorSection />
-      </ParallaxLayer>
 
       {/* Features Section */}
-      <ParallaxLayer speed={0.03}>
         <FeaturesSection />
-      </ParallaxLayer>
 
       {/* Explainer Video */}
-      <ParallaxLayer speed={0.04}>
         <VideoSection />
-      </ParallaxLayer>
 
 
       {/* Stats */}
-      <ParallaxLayer speed={0.02}>
         <StatsSection />
-      </ParallaxLayer>
 
       {/* AI Power */}
-      <ParallaxLayer speed={0.06}>
         <AIPowerSection />
-      </ParallaxLayer>
 
       {/* Comparison */}
-      <ParallaxLayer speed={0.03}>
         <ComparisonSection />
-      </ParallaxLayer>
 
       {/* Testimonials */}
-      <ParallaxLayer speed={0.05}>
         <TestimonialsSection />
-      </ParallaxLayer>
 
       {/* Pricing */}
-      <ParallaxLayer speed={0.04}>
         <PricingPreviewSection />
-      </ParallaxLayer>
 
       {/* FAQ */}
-      <ParallaxLayer speed={0.03}>
         <FAQSection />
-      </ParallaxLayer>
 
       {/* CTA */}
-      <ParallaxLayer speed={0.05}>
         <section className="container mx-auto px-4 py-20">
           <div className="scroll-reveal opacity-0 scale-95 transition-all duration-700 ease-out">
             <div className="relative overflow-hidden rounded-lg border border-primary/20 gradient-hero p-12 text-center">
-              <TypewriterEffectSmooth
-                words={[
-                  { text: "Ready" },
-                  { text: "to" },
-                  { text: "Level" },
-                  { text: "Up?", className: "text-primary dark:text-primary" },
-                ]}
-                className="font-serif justify-center text-foreground"
-              />
+              <h2 className="font-serif text-3xl font-bold text-foreground md:text-4xl">Ready to Level <span className="text-primary">Up?</span></h2>
               <p className="mt-3 text-muted-foreground">Start learning with AI-powered assistance across 4 domains</p>
               <Button size="lg" className="mt-6 hover-scale" asChild>
                 <Link to="/domains">Get Started Free <ArrowRight className="ml-2 h-4 w-4" /></Link>
@@ -145,26 +103,19 @@ const Index = () => {
             </div>
           </div>
         </section>
-      </ParallaxLayer>
 
       <Footer />
 
       <style>{`
         ${scrollRevealStyle}
-        @keyframes gradient-shift {
-          0% { background-position: 0% 50%; }
-          50% { background-position: 100% 50%; }
-          100% { background-position: 0% 50%; }
-        }
-        .animate-gradient-shift { animation: gradient-shift 4s ease infinite; }
         @keyframes hero-badge {
           0% { opacity: 0; transform: translateY(20px) scale(0.95); }
           100% { opacity: 1; transform: translateY(0) scale(1); }
         }
         .animate-hero-badge { animation: hero-badge 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both; }
         @keyframes hero-title {
-          0% { opacity: 0; transform: translateY(30px); filter: blur(8px); }
-          100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+          0% { opacity: 0; transform: translateY(20px); }
+          100% { opacity: 1; transform: translateY(0); }
         }
         .animate-hero-title { animation: hero-title 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both; }
         @keyframes hero-subtitle {
@@ -177,11 +128,6 @@ const Index = () => {
           100% { opacity: 1; transform: translateY(0) scale(1); }
         }
         .animate-hero-cta { animation: hero-cta 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
-        @keyframes scroll-dot {
-          0%, 100% { transform: translateY(0); opacity: 0.6; }
-          50% { transform: translateY(8px); opacity: 1; }
-        }
-        .animate-scroll-dot { animation: scroll-dot 2s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
       `}</style>
     </div>
   );

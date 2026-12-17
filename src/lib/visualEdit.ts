@@ -102,13 +102,13 @@ export const VISUAL_EDIT_AGENT = `<script>(function(){
 
   var STYLE = document.createElement('style');
   STYLE.textContent = [
-    '[data-lunor-id]:hover{outline:1px dashed #ef4444 !important;outline-offset:1px;}',
-    '.__lunor-sel{outline:2px solid #ef4444 !important;outline-offset:1px;}',
+    '[data-lunor-id]:hover{outline:1px dashed #0077b6 !important;outline-offset:1px;}',
+    '.__lunor-sel{outline:2px solid #0077b6 !important;outline-offset:1px;}',
     '[contenteditable]{cursor:text !important;}',
-    '.__lunor-drop-before{box-shadow:0 -3px 0 0 #ef4444 !important;}',
-    '.__lunor-drop-after{box-shadow:0 3px 0 0 #ef4444 !important;}',
-    '.__lunor-drop-inside{outline:2px dotted #ef4444 !important;}',
-    '#__lunor-hud{position:fixed;left:8px;bottom:8px;z-index:2147483647;background:#000;color:#fff;font:11px/1.4 ui-monospace,monospace;padding:6px 9px;border:1px solid #ef4444;border-radius:6px;opacity:.9;pointer-events:none;max-width:70vw}'
+    '.__lunor-drop-before{box-shadow:0 -3px 0 0 #0077b6 !important;}',
+    '.__lunor-drop-after{box-shadow:0 3px 0 0 #0077b6 !important;}',
+    '.__lunor-drop-inside{outline:2px dotted #0077b6 !important;}',
+    '#__lunor-hud{position:fixed;left:8px;bottom:8px;z-index:2147483647;background:#000;color:#fff;font:11px/1.4 ui-monospace,monospace;padding:6px 9px;border:1px solid #0077b6;border-radius:6px;opacity:.9;pointer-events:none;max-width:70vw}'
   ].join('');
   document.head && document.head.appendChild(STYLE);
 

@@ -448,7 +448,7 @@ const LevelWorkspace = ({ domainId, domainName, level, videoUrl, onBack, onCompl
             type="button"
             size="sm"
             onClick={startVideo}
-            className="flex-1 bg-gradient-to-r from-red-600 to-red-500 text-white shadow-[0_0_18px_-4px_rgba(239,68,68,0.7)] hover:from-red-500 hover:to-red-400"
+            className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90"
           >
             <Play className="mr-1.5 h-3.5 w-3.5 fill-current" /> Start
           </Button>

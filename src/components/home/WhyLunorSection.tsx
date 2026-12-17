@@ -1,7 +1,6 @@
 import { CheckCircle2, XCircle, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import whyLunorImg from "@/assets/sections/why-lunor.jpg";
 
 const problems = [
   "Scattered YouTube tutorials with no clear path",
@@ -22,10 +21,6 @@ const solutions = [
 const WhyLunorSection = () => (
   <section className="relative overflow-hidden py-24">
     {/* Background image with overlay */}
-    <div className="absolute inset-0 z-0">
-      <img src={whyLunorImg} alt="" className="h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-background/90 backdrop-blur-sm" />
-    </div>
 
     <div className="container relative z-10 mx-auto px-4">
       <div className="mb-12 text-center scroll-reveal opacity-0 translate-y-6 transition-all duration-700 ease-out">

@@ -111,12 +111,12 @@ export default {
   			lg: 'var(--shadow-lg)',
   			xl: 'var(--shadow-xl)',
   			'2xl': 'var(--shadow-2xl)',
-  			glow: '0 0 40px -8px hsl(var(--primary) / 0.5)'
+  			glow: '0 10px 28px -14px hsl(var(--primary) / 0.45)'
   		},
 		fontFamily: {
-			sans: ['DM Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-			display: ['Space Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-			serif: ['Space Grotesk', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+			sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+			display: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+			serif: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
 			mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace']
 		}
   	}
