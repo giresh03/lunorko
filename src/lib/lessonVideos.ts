@@ -1,4 +1,4 @@
-import htmlFundamentals from "@/assets/html-fundamentals.mp4.asset.json";
+import htmlFundamentals from "@/assets/html-fundamentals-explainer.mp4.asset.json";
 
 /** key: `${domainId}:${levelIndex}` */
 const LESSON_VIDEOS: Record<string, string> = {
